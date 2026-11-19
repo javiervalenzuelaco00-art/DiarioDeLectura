@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">DiarioDeLectura</string>}
+    <string name="titulo_lista">Lista de Libros</string>
+
+    <string name="btn_buscar">🔍</string>
+    <string name="btn_eliminar">✕</string>
+    <string name="btn_agregar">+</string>
+
+    <string name="libro_it">IT</string>
+    <string name="autor_stephen_king">Stephen King</string>
+    <string name="estado_terminado">Terminado</string>
+
+    <string name="libro_diario_bill">Diario de Bill</string>
+    <string name="autor_alex_hirsch">Alex Hirsch</string>
+    <string name="estado_leyendo">Leyendo</string>
+
+    <string name="libro_elevacion">Elevación</string>
+    <string name="estado_guardado">Guardado</string>
+
+    <string name="btn_resumenes">Resumen de los libros</string>
+    <string name="btn_ia">Asistente IA 🤖</string>
+
+
+
+
+    <string name="cd_logo_app">Logo de Diario de Lectura</string>
+
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_contrasena">Contraseña</string>
+
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="btn_crear_cuenta">Crear cuenta</string>
+
+
+
+
+    <string name="titulo_resumenes">Resumen de Libros</string>
+
+    <string name="titulo_it">📖 IT</string>
+    <string name="resumen_it">It es una novela de terror publicada en 1986 por Stephen King que sigue a un grupo de amigos enfrentados a una entidad maligna que cambia de forma en el pueblo ficticio de Derry, Maine.</string>
+
+    <string name="titulo_diario_bill">📔 Diario de Bill</string>
+    <string name="resumen_diario_bill">Bill Cipher relata sus secretos, experiencias y pensamientos mientras revela misterios y acontecimientos relacionados con el universo de Gravity Falls.</string>
+
+    <string name="titulo_elevacion">📚 Elevación</string>
+    <string name="resumen_elevacion">Scott Carey comienza a perder peso de forma inexplicable sin cambiar físicamente. Este fenómeno transforma su visión de la vida y de las personas que lo rodean.</string>
+
+    <string name="btn_editar">Editar</string>
+    <string name="btn_eliminar_libro">Eliminar</string>
+    <string name="btn_marcar_leido">Marcar como leído</string>
+    <string name="btn_volver_lista">Volver a la lista</string>
+
+
+
+    <string name="titulo_buscar_libro">Buscar Libro</string>
+    <string name="hint_buscar_libro">Buscar libro...</string>
+    <string name="resultado_encontrado">Resultado encontrado</string>
+    <string name="sin_resultados">No se encontraron resultados</string>
+    <string name="cd_portada_elevacion">Portada de Elevación</string>
+
+
+
+    <string name="titulo_crear_cuenta">Crear Cuenta</string>
+    <string name="hint_nombre_usuario">Nombre de usuario</string>
+    <string name="hint_repetir_contrasena">Repetir contraseña</string>
+    <string name="pregunta_genero">¿Qué género prefieres leer?</string>
+    <string name="genero_fantasia">Fantasía</string>
+    <string name="genero_ciencia_ficcion">Ciencia Ficción</string>
+    <string name="genero_terror">Terror</string>
+    <string name="acepto_terminos">Acepto los términos y condiciones</string>
+</resources>
