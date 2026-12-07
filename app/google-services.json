@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822577098568",
+    "project_id": "diariodelectura-f5bf4",
+    "storage_bucket": "diariodelectura-f5bf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822577098568:android:97f7671e3d0483e5550d7d",
+        "android_client_info": {
+          "package_name": "com.example.diariodelectura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUwIV5EvCJK8xNDgPa0MlC11lQ6kPxR-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

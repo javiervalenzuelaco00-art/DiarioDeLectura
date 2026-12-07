@@ -11,30 +11,43 @@
         android:theme="@style/Theme.DiarioDeLectura">
 
         <activity
+            android:name=".NuevoLibroActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".PerfilActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".DetalleActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".BuscarActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".RegistroActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".IaActivity"
+            android:exported="false"/>
+
+        <activity
             android:name=".ListarActivity"
-            android:exported="false" />
+            android:exported="false"/>
 
         <activity
             android:name=".MainActivity"
             android:exported="true">
 
             <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
 
         </activity>
-
-        <activity android:name=".RegistroActivity" />
-
-        <activity
-            android:name=".DetalleActivity"
-            android:exported="false" />
-
-        <activity android:name=".BuscarActivity"/>
-
-        <activity android:name=".IaActivity"/>
 
     </application>
 

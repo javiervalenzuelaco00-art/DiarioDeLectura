@@ -12,66 +12,52 @@
         android:padding="20dp">
 
         <TextView
+            android:id="@+id/txtTituloIA"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Asistente IA"
+            android:text="@string/titulo_ia"
             android:textSize="28sp"
             android:textStyle="bold"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Selecciona tu género favorito:"
-            android:textSize="18sp"
-            android:layout_marginTop="20dp"/>
+            android:layout_marginTop="20dp"
+            android:text="@string/pregunta_ia"/>
 
-        <RadioGroup
-            android:id="@+id/rdgGeneroIA"
+        <EditText
+            android:id="@+id/edtPreguntaIA"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
-
-            <RadioButton
-                android:id="@+id/rdbCienciaFiccion"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Ciencia Ficción"/>
-
-            <RadioButton
-                android:id="@+id/rdbFantasia"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Fantasía"/>
-
-            <RadioButton
-                android:id="@+id/rdbTerror"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Terror"/>
-
-        </RadioGroup>
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_ia"/>
 
         <Button
             android:id="@+id/btnPreguntarIA"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Obtener recomendación"
-            android:layout_marginTop="20dp"/>
+            android:layout_marginTop="20dp"
+            android:text="@string/btn_preguntar"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Respuesta de la IA:"
-            android:textStyle="bold"
-            android:textSize="18sp"
-            android:layout_marginTop="20dp"/>
+            android:layout_marginTop="20dp"
+            android:text="@string/respuesta_ia"
+            android:textStyle="bold"/>
 
         <TextView
             android:id="@+id/txtRespuestaIA"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
             android:padding="12dp"
-            android:text="Selecciona un género y presiona 'Obtener recomendación'."
-            android:layout_marginTop="10dp"/>
+            android:text="@string/texto_inicial_ia"/>
+        <Button
+            android:id="@+id/btnVolverIA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_volver_lista"
+            android:layout_marginTop="20dp"/>
 
     </LinearLayout>
 

@@ -2,10 +2,10 @@ package com.example.diariodelectura
 
 import android.os.Bundle
 import android.widget.Button
-import android.widget.RadioButton
-import android.widget.RadioGroup
+import android.widget.EditText
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
+import android.content.Intent
 
 class IaActivity : AppCompatActivity() {
 
@@ -13,33 +13,49 @@ class IaActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.iaactivity)
 
-        val radioGroup = findViewById<RadioGroup>(R.id.rdgGeneroIA)
-        val btnPregunta = findViewById<Button>(R.id.btnPreguntarIA)
+        val edtPregunta = findViewById<EditText>(R.id.edtPreguntaIA)
+        val btnPreguntar = findViewById<Button>(R.id.btnPreguntarIA)
         val txtRespuesta = findViewById<TextView>(R.id.txtRespuestaIA)
+        val btnVolver = findViewById<Button>(R.id.btnVolverIA)
 
-        btnPregunta.setOnClickListener {
+        btnVolver.setOnClickListener {
+            val intent = Intent(this, ListarActivity::class.java)
+            startActivity(intent)
+            finish()
+        }
 
-            when (radioGroup.checkedRadioButtonId) {
+        btnPreguntar.setOnClickListener {
 
-                R.id.rdbCienciaFiccion -> {
+            val consulta = edtPregunta.text.toString().lowercase()
+
+            when {
+
+                consulta.contains("terror") -> {
                     txtRespuesta.text =
-                        "Recomendación IA: Diario de Bill.\n\nAutor: Alex Hirsch.\nGénero: Ciencia Ficción.\nUna obra llena de misterios, criaturas extrañas y secretos que expanden el universo de Gravity Falls."
+                        "La IA recomienda: IT\n\nAutor: Stephen King\nGénero: Terror\nUna novela de terror sobre una entidad que adopta la forma de los peores miedos de sus víctimas."
                 }
 
-                R.id.rdbFantasia -> {
+                consulta.contains("fantasia") ||
+                        consulta.contains("fantasía") -> {
+
                     txtRespuesta.text =
-                        "Recomendación IA: Elevación.\n\nAutor: Stephen King.\nGénero: Fantasía.\nScott Carey experimenta un fenómeno inexplicable que cambiará su vida y su forma de ver el mundo."
+                        "La IA recomienda: Elevación\n\nAutor: Stephen King\nGénero: Fantasía\nUna historia breve sobre un fenómeno inexplicable que cambia la vida de Scott Carey."
                 }
 
-                R.id.rdbTerror -> {
+                consulta.contains("ciencia") ||
+                        consulta.contains("ficcion") ||
+                        consulta.contains("ficción") -> {
+
                     txtRespuesta.text =
-                        "Recomendación IA: IT.\n\nAutor: Stephen King.\nGénero: Terror.\nUn grupo de amigos debe enfrentarse a una entidad maligna que adopta la forma de los peores miedos de sus víctimas."
+                        "La IA recomienda: Diario de Bill\n\nAutor: Alex Hirsch\nGénero: Ciencia Ficción\nUn libro lleno de misterios y secretos ambientados en el universo de Gravity Falls."
                 }
 
                 else -> {
+
                     txtRespuesta.text =
-                        "Selecciona un género para obtener una recomendación."
+                        "Prueba escribiendo: Terror, Fantasía o Ciencia Ficción."
                 }
+
             }
         }
     }

@@ -6,6 +6,8 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.cardview.widget.CardView
 import android.widget.SearchView
+import android.content.Intent
+import android.widget.Button
 
 class BuscarActivity : AppCompatActivity() {
 
@@ -16,6 +18,13 @@ class BuscarActivity : AppCompatActivity() {
         val searchLibro = findViewById<SearchView>(R.id.searchLibro)
         val cardElevacion = findViewById<CardView>(R.id.cardElevacion)
         val txtResultado = findViewById<TextView>(R.id.txtResultado)
+        val btnVolver = findViewById<Button>(R.id.btnVolverLista)
+
+        btnVolver.setOnClickListener {
+            val intent = Intent(this, ListarActivity::class.java)
+            startActivity(intent)
+            finish()
+        }
 
         searchLibro.setOnQueryTextListener(object : SearchView.OnQueryTextListener {
 
