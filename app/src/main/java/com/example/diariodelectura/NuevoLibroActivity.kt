@@ -12,10 +12,13 @@ class NuevoLibroActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
         setContentView(R.layout.activity_nuevo_libro)
 
         val edtTitulo = findViewById<EditText>(R.id.edtTituloLibro)
         val edtAutor = findViewById<EditText>(R.id.edtAutorLibro)
+        val edtGenero = findViewById<EditText>(R.id.edtGeneroLibro)
+        val edtPaginas = findViewById<EditText>(R.id.edtPaginasTotales)
 
         val btnGuardar = findViewById<Button>(R.id.btnGuardarLibro)
         val btnCancelar = findViewById<Button>(R.id.btnCancelarLibro)
@@ -24,6 +27,8 @@ class NuevoLibroActivity : AppCompatActivity() {
 
             val titulo = edtTitulo.text.toString().trim()
             val autor = edtAutor.text.toString().trim()
+            val genero = edtGenero.text.toString().trim()
+            val paginasTexto = edtPaginas.text.toString().trim()
 
             if (titulo.isEmpty()) {
                 edtTitulo.error = "Escribe un título"
@@ -37,28 +42,58 @@ class NuevoLibroActivity : AppCompatActivity() {
                 return@setOnClickListener
             }
 
-            val uid =
-                FirebaseAuth.getInstance().currentUser!!.uid
+            if (genero.isEmpty()) {
+                edtGenero.error = "Escribe el género literario"
+                edtGenero.requestFocus()
+                return@setOnClickListener
+            }
+
+            val paginasTotales = paginasTexto.toIntOrNull()
+
+            if (paginasTotales == null || paginasTotales <= 0) {
+                edtPaginas.error =
+                    "Escribe un número válido mayor que 0"
+
+                edtPaginas.requestFocus()
+                return@setOnClickListener
+            }
+
+            val usuario = FirebaseAuth.getInstance().currentUser
+
+            if (usuario == null) {
+                Toast.makeText(
+                    this,
+                    "Debes iniciar sesión",
+                    Toast.LENGTH_SHORT
+                ).show()
+                return@setOnClickListener
+            }
+
+            btnGuardar.isEnabled = false
 
             val datos = hashMapOf(
                 "titulo" to titulo,
                 "autor" to autor,
-                "capitulosLeidos" to 0
+                "genero" to genero,
+                "paginasTotales" to paginasTotales,
+                "capitulosLeidos" to 0,
+                "comentario" to ""
             )
 
-            FirebaseFirestore
-                .getInstance()
+            FirebaseFirestore.getInstance()
                 .collection("usuarios")
-                .document(uid)
+                .document(usuario.uid)
                 .collection("libros")
                 .add(datos)
-                .addOnCompleteListener(this) { entregado ->
+                .addOnCompleteListener(this) { tarea ->
 
-                    if (entregado.isSuccessful) {
+                    btnGuardar.isEnabled = true
+
+                    if (tarea.isSuccessful) {
 
                         Toast.makeText(
                             this,
-                            "Libro guardado",
+                            "Libro guardado correctamente",
                             Toast.LENGTH_SHORT
                         ).show()
 
@@ -68,7 +103,8 @@ class NuevoLibroActivity : AppCompatActivity() {
 
                         Toast.makeText(
                             this,
-                            entregado.exception?.message ?: "Error desconocido",
+                            tarea.exception?.message
+                                ?: "No se pudo guardar el libro",
                             Toast.LENGTH_LONG
                         ).show()
                     }

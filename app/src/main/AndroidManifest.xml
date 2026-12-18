@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- PERMISO PARA FIREBASE Y GEMINI -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- PERMISO PARA COMPROBAR CONEXION -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <application
         android:allowBackup="true"
@@ -10,41 +17,57 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DiarioDeLectura">
 
+        <!-- NUEVO LIBRO -->
         <activity
             android:name=".NuevoLibroActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- PERFIL -->
         <activity
             android:name=".PerfilActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- RESUMENES -->
         <activity
             android:name=".DetalleActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- DETALLE DINAMICO DE LIBRO -->
+        <activity
+            android:name=".DetalleLibroActivity"
+            android:exported="false" />
+
+        <!-- BUSCAR -->
         <activity
             android:name=".BuscarActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- REGISTRO -->
         <activity
             android:name=".RegistroActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- ASISTENTE GEMINI -->
         <activity
             android:name=".IaActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- LISTA DE LIBROS -->
         <activity
             android:name=".ListarActivity"
-            android:exported="false"/>
+            android:exported="false" />
 
+        <!-- PANTALLA PRINCIPAL -->
         <activity
             android:name=".MainActivity"
             android:exported="true">
 
             <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
+
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+
             </intent-filter>
 
         </activity>

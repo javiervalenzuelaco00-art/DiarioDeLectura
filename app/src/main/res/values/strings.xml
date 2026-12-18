@@ -1,46 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">DiarioDeLectura</string>}
+
+    <string name="app_name">DiarioDeLectura</string>
     <string name="titulo_lista">Lista de Libros</string>
 
+    <!-- BOTONES -->
     <string name="btn_buscar">🔍</string>
     <string name="btn_eliminar">✕</string>
     <string name="btn_agregar">+</string>
+    <string name="perfil">Perfil</string>
+    <string name="btn_resumenes">Resumen de los libros</string>
+    <string name="btn_ia">Asistente IA 🤖</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="btn_volver_lista">Volver a la lista</string>
 
+    <!-- LIBRO IT -->
     <string name="libro_it">IT</string>
     <string name="autor_stephen_king">Stephen King</string>
     <string name="estado_terminado">Terminado</string>
     <string name="cd_portada_it">Portada del libro IT</string>
 
-
+    <!-- DIARIO DE BILL -->
     <string name="libro_diario_bill">Diario de Bill</string>
     <string name="autor_alex_hirsch">Alex Hirsch</string>
     <string name="estado_leyendo">Leyendo</string>
     <string name="cd_portada_diario_bill">Portada del libro Diario de Bill</string>
 
-
+    <!-- ELEVACION -->
     <string name="libro_elevacion">Elevación</string>
     <string name="estado_guardado">Guardado</string>
-    <string name="perfil">Perfil</string>
-    <string name="btn_resumenes">Resumen de los libros</string>
-    <string name="btn_ia">Asistente IA 🤖</string>
     <string name="cd_portada_elevacion">Portada del libro Elevación</string>
 
+    <!-- USUARIO -->
     <string name="usuario_sin_correo">Usuario</string>
-    <string name="cerrar_sesion">Cerrar sesión</string>
     <string name="usuario_con_correo">Usuario: %1$s</string>
-
-
     <string name="cd_logo_app">Logo de Diario de Lectura</string>
 
+    <!-- LOGIN -->
     <string name="hint_correo">Correo electrónico</string>
     <string name="hint_contrasena">Contraseña</string>
-
     <string name="btn_ingresar">Ingresar</string>
     <string name="btn_crear_cuenta">Crear cuenta</string>
 
-
-
-
+    <!-- RESUMENES -->
     <string name="titulo_resumenes">Resumen de Libros</string>
 
     <string name="titulo_it">📖 IT</string>
@@ -55,18 +57,15 @@
     <string name="btn_editar">Editar</string>
     <string name="btn_eliminar_libro">Eliminar</string>
     <string name="btn_marcar_leido">Marcar como leído</string>
-    <string name="btn_volver_lista">Volver a la lista</string>
 
-
-
+    <!-- BUSCAR -->
     <string name="titulo_buscar_libro">Buscar Libro</string>
     <string name="hint_buscar_libro">Buscar libro...</string>
     <string name="resultado_encontrado">Resultado encontrado</string>
     <string name="sin_resultados">No se encontraron resultados</string>
     <string name="portada_elevacion">Portada de Elevación</string>
 
-
-
+    <!-- REGISTRO -->
     <string name="titulo_crear_cuenta">Crear Cuenta</string>
     <string name="hint_nombre_usuario">Nombre de usuario</string>
     <string name="hint_repetir_contrasena">Repetir contraseña</string>
@@ -77,21 +76,32 @@
     <string name="acepto_terminos">Acepto los términos y condiciones</string>
     <string name="btn_volver_login">Volver al Login</string>
 
-
-
+    <!-- IA -->
     <string name="titulo_ia">Asistente IA</string>
     <string name="pregunta_ia">¿Qué tipo de lectura buscas hoy?</string>
     <string name="hint_ia">Ejemplo: Terror</string>
-    <string name="btn_preguntar">Preguntar</string>
-    <string name="respuesta_ia">Respuesta:</string>
-    <string name="texto_inicial_ia">Escribe un género y presiona Preguntar.</string>
+    <string name="btn_preguntar">Generar recomendación</string>
+    <string name="respuesta_ia">Tus recomendaciones</string>
+    <string name="texto_inicial_ia">Escribe qué te gustaría leer.</string>
 
+    <!-- GEMINI -->
+    <string name="ia_leyendo">Leyendo tus libros guardados</string>
+    <string name="ia_pensando">Gemini está preparando tus recomendaciones</string>
+    <string name="ia_sin_libros">Aún no tienes libros guardados. Agrega algunos desde la lista.</string>
+    <string name="ia_sin_sesion">Debes iniciar sesión para recibir recomendaciones.</string>
+    <string name="ia_error">No se pudo generar: %1$s</string>
+    <string name="ia_respuesta_vacia">Gemini no generó una respuesta. Inténtalo nuevamente.</string>
 
+    <string name="ia_modelo" translatable="false">gemini-3.5-flash-lite</string>
 
+    <string name="ia_instruccion" formatted="false">Eres un recomendador de libros de Diario de Lectura.\n\nSOLICITUD:\nMARCADOR_PREGUNTA\n\nLIBROS GUARDADOS:\nMARCADOR_LIBROS\n\nREGLAS:\n1. Recomienda entre 1 y 3 libros EXCLUSIVAMENTE de la lista.\n2. El género literario es el criterio principal de selección.\n3. Si el usuario pide terror, recomienda libros cuyo género sea Terror.\n4. Si pide fantasía, recomienda libros cuyo género sea Fantasía.\n5. Si pide misterio, recomienda libros cuyo género sea Misterio.\n6. Si no existe ningún libro del género solicitado, indica que no hay coincidencias. No recomiendes libros de otros géneros.\n7. No inventes libros, autores ni géneros.\n8. No saludes ni hagas preguntas.\n9. No uses asteriscos ni formato Markdown.\n10. Responde en español.\n\nFORMATO:\n1. Título - Autor\nGénero: Género literario\nExplicación breve de por qué coincide con la solicitud.\n\nSi no hay coincidencias, responde: No tienes libros guardados de ese género.</string>
+
+    <!-- NUEVO LIBRO -->
     <string name="nuevo_libro_titulo">Nuevo Libro</string>
     <string name="nuevo_libro_hint_titulo">Título</string>
     <string name="nuevo_libro_hint_autor">Autor</string>
     <string name="nuevo_libro_guardar">Guardar</string>
     <string name="nuevo_libro_cancelar">Cancelar</string>
     <string name="agregar_libro">Agregar libro</string>
+
 </resources>

@@ -1,46 +1,73 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
+    android:fillViewport="true">
 
-    <TextView
+    <LinearLayout
+        android:id="@+id/main"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/nuevo_libro_titulo"
-        android:textSize="24sp"
-        android:textStyle="bold"/>
+        android:orientation="vertical"
+        android:padding="16dp">
 
-    <EditText
-        android:id="@+id/edtTituloLibro"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:hint="@string/nuevo_libro_hint_titulo"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nuevo_libro_titulo"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
 
-    <EditText
-        android:id="@+id/edtAutorLibro"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:hint="@string/nuevo_libro_hint_autor"/>
+        <EditText
+            android:id="@+id/edtTituloLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="@string/nuevo_libro_hint_titulo"
+            android:inputType="textCapSentences"/>
 
-    <Button
-        android:id="@+id/btnGuardarLibro"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="@string/nuevo_libro_guardar"/>
+        <EditText
+            android:id="@+id/edtAutorLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/nuevo_libro_hint_autor"
+            android:inputType="textCapWords"/>
 
-    <Button
-        android:id="@+id/btnCancelarLibro"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:text="@string/nuevo_libro_cancelar"/>
+        <EditText
+            android:id="@+id/edtGeneroLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Género literario (Ej: Terror, Fantasía, Misterio)"
+            android:inputType="textCapWords"/>
 
-</LinearLayout>
+        <EditText
+            android:id="@+id/edtPaginasTotales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="Número total de páginas"
+            android:inputType="number"/>
+
+        <Button
+            android:id="@+id/btnGuardarLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/nuevo_libro_guardar"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnCancelarLibro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/nuevo_libro_cancelar"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+
+</ScrollView>

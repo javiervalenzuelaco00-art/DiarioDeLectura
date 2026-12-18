@@ -3,88 +3,122 @@
 <ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:padding="20dp">
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_resumenes"
-            android:textSize="28sp"
+            android:text="Detalle del libro"
+            android:textSize="26sp"
             android:textStyle="bold"
             android:layout_marginBottom="20dp"/>
 
         <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/txtTituloDetalle"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_it"
-            android:textSize="22sp"
+            android:textSize="24sp"
             android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/txtAutorDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/txtGeneroDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/txtCapitulosDetalle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textSize="16sp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/resumen_it"
-            android:layout_marginBottom="20dp"/>
+            android:layout_marginTop="20dp"
+            android:text="Páginas totales"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
 
         <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/txtPaginasTotales"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_diario_bill"
-            android:textSize="22sp"
-            android:textStyle="bold"/>
+            android:layout_marginTop="6dp"
+            android:text="Sin registrar"
+            android:textSize="16sp"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/resumen_diario_bill"
-            android:layout_marginBottom="20dp"/>
+            android:layout_marginTop="20dp"
+            android:text="Editar capítulos leídos"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
 
-        <TextView
-            android:layout_width="wrap_content"
+        <EditText
+            android:id="@+id/edtCapitulosLeidos"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_elevacion"
-            android:textSize="22sp"
-            android:textStyle="bold"/>
+            android:inputType="number"
+            android:hint="Cantidad de capítulos leídos"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/resumen_elevacion"
-            android:layout_marginBottom="20dp"/>
+            android:layout_marginTop="20dp"
+            android:text="Comentarios del libro"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <EditText
+            android:id="@+id/edtComentarioLibro"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="top"
+            android:padding="12dp"
+            android:hint="Escribe tus comentarios sobre este libro..."
+            android:inputType="textMultiLine"/>
 
         <Button
-            android:id="@+id/btnEditar"
+            android:id="@+id/btnGuardarCambios"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/btn_editar"
-            android:layout_marginTop="10dp"/>
+            android:layout_marginTop="20dp"
+            android:text="Guardar cambios"
+            android:textAllCaps="false"/>
 
         <Button
             android:id="@+id/btnEliminarLibro"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/btn_eliminar_libro"
-            android:layout_marginTop="10dp"/>
-
-        <Button
-            android:id="@+id/btnMarcarLeido"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/btn_marcar_leido"
-            android:layout_marginTop="10dp"/>
+            android:layout_marginTop="10dp"
+            android:text="Eliminar libro"
+            android:textAllCaps="false"/>
 
         <Button
             android:id="@+id/btnVolver"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/btn_volver_lista"
-            android:layout_marginTop="10dp"/>
+            android:layout_marginTop="10dp"
+            android:text="Volver a la lista"
+            android:textAllCaps="false"/>
 
     </LinearLayout>
 
